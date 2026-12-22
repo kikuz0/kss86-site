@@ -39,6 +39,18 @@
     letter-spacing: 0.25em;
     color: #bcccdc;
   }
+  nav {
+    background: #243b53;
+    text-align: center;
+    padding: 0.6rem 1rem;
+  }
+  nav a {
+    color: #d9e2ec;
+    text-decoration: none;
+    margin: 0 0.9rem;
+    font-size: 0.95rem;
+  }
+  nav a:hover { text-decoration: underline; }
   main {
     max-width: 760px;
     margin: 0 auto;
@@ -59,9 +71,17 @@
     border-bottom: 2px solid var(--line);
     padding-bottom: 0.5rem;
   }
+  h3 {
+    margin: 1.4rem 0 0.5rem;
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  h3:first-of-type { margin-top: 0; }
   p { margin: 0 0 1rem; }
   p:last-child { margin-bottom: 0; }
-  ul { margin: 0; padding-left: 1.4em; }
+  ul { margin: 0 0 1rem; padding-left: 1.4em; }
+  ul:last-child { margin-bottom: 0; }
   li { margin-bottom: 0.4rem; }
   li:last-child { margin-bottom: 0; }
   table {
@@ -95,6 +115,7 @@
     main { padding: 1.5rem 1rem 2rem; }
     section { padding: 1.4rem 1.2rem; }
     th { width: 6.5em; }
+    nav a { margin: 0 0.5rem; }
   }
 </style>
 </head>
@@ -105,20 +126,61 @@
   <div class="en">KSS LLC</div>
 </header>
 
+<nav>
+  <a href="#business">事業内容</a>
+  <a href="#about">会社概要</a>
+  <a href="#contact">お問い合わせ</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+</nav>
+
 <main>
 
-  <section>
+  <section id="business">
     <h2>事業内容</h2>
-    <p>KSS合同会社は、舞台・音響・照明設備に関する技術支援と、現場業務の効率化を目的としたソフトウェア開発を行っています。</p>
+    <p>KSS合同会社は奈良県御所市を拠点に、舞台・音響・照明設備に関する技術支援、電気工事、消防用設備等の点検、建築図面のデータ化、および現場業務の効率化を目的としたソフトウェア開発を行っています。現場で実際に使う立場から、設備の運用と記録・図面の整備を一貫して支援します。</p>
+
+    <h3>舞台・音響・照明設備の技術支援</h3>
+    <p>ホール・劇場・イベント会場などで使用される舞台機構、音響、照明設備について、運用支援と技術調査を行います。既存設備の状態確認、更新・改修に向けた仕様検討、制御データの移行や不具合の原因調査など、現場の運用に即した支援を行います。</p>
     <ul>
       <li>舞台・音響・照明設備の運用支援、設備に関する技術調査</li>
+      <li>照明卓・音響卓などの制御データの移行、検証</li>
+      <li>設備更新に向けた仕様検討、見積支援</li>
+    </ul>
+
+    <h3>電気工事</h3>
+    <p>建物内の電気設備に関する工事を行います。照明器具やコンセント、配線まわりの改修・増設のほか、舞台・音響・照明設備に付随する電源工事にも対応します。</p>
+    <ul>
+      <li>照明器具、コンセント、スイッチの増設・交換</li>
+      <li>配線の改修、専用回路の増設</li>
+      <li>舞台・音響・照明設備に付随する電源工事</li>
+    </ul>
+
+    <h3>消防用設備等の点検</h3>
+    <p>消防法に基づく消防用設備等の点検を行います。自動火災報知設備、誘導灯、消火器などの点検と、点検結果の記録・報告書の作成まで対応します。</p>
+    <ul>
+      <li>自動火災報知設備、誘導灯、非常用照明の点検</li>
+      <li>消火器、屋内消火栓設備などの点検</li>
+      <li>点検結果の記録、報告書の作成</li>
+    </ul>
+
+    <h3>建築図面のデータ化</h3>
+    <p>紙の建築図面やPDF形式の図面を、編集・再利用できるCADデータへ変換します。既存建物の改修計画や設備更新の検討に使えるよう、平面図を中心に正確なデータ化を行います。</p>
+    <ul>
+      <li>紙図面・PDF図面からCADデータへの変換</li>
+      <li>平面図、設備図などのトレース・清書</li>
+      <li>図面データの整理、保管用データの整備</li>
+    </ul>
+
+    <h3>ソフトウェア開発</h3>
+    <p>現場業務の効率化を目的としたソフトウェア・ツールの企画と開発を行います。モバイルアプリ、デスクトップアプリの開発のほか、業務システムの構築と運用支援にも対応します。</p>
+    <ul>
       <li>業務効率化のためのソフトウェア・ツールの企画、開発</li>
       <li>モバイルアプリ、デスクトップアプリの開発</li>
       <li>業務システムの構築、運用支援</li>
     </ul>
   </section>
 
-  <section>
+  <section id="about">
     <h2>会社概要</h2>
     <table>
       <tr>
@@ -126,20 +188,23 @@
         <td>KSS合同会社（KSS LLC）</td>
       </tr>
       <tr>
-      </tr>
-      <tr>
         <th>所在地</th>
         <td>〒639-2306<br>奈良県御所市三室304 サニークアイエット2-102</td>
       </tr>
       <tr>
         <th>事業内容</th>
-        <td>舞台・音響・照明設備の技術支援、ソフトウェア開発</td>
+        <td>舞台・音響・照明設備の技術支援、電気工事、消防用設備等の点検、建築図面のデータ化、ソフトウェア開発</td>
+      </tr>
+      <tr>
+        <th>対応エリア</th>
+        <td>奈良県内を中心に、近畿圏</td>
       </tr>
     </table>
   </section>
 
-  <section>
+  <section id="contact">
     <h2>お問い合わせ</h2>
+    <p>業務に関するお問い合わせは、電話またはメールで受け付けています。</p>
     <table>
       <tr>
         <th>電話</th>
